@@ -1,6 +1,21 @@
 # NEXUS ENERGY
 
+![Nexus Energy](showcase/cover.svg)
+
+[English](README.en.md) · [架构、开发与路线图](DEVELOPMENT.md) · [自动测试](https://github.com/wenjun-uni/nexus-energy/actions/workflows/checks.yml) · **[在线演示](https://wenjun-uni.github.io/wenjun-uni/demo/nexus-energy/)** · [操作动图](showcase/demo.gif) · [发布版本](https://github.com/wenjun-uni/nexus-energy/releases)
+
 储能电池制造的互动控制台，支持从产线矩阵进入设备检查与电芯结构视图。
+
+![Nexus Energy · 示例画面](showcase/preview.png)
+
+<details>
+<summary>展开查看实际操作</summary>
+
+从电池产线进入电芯和卷芯的内部视图。
+
+![展开查看实际操作](showcase/demo.gif)
+
+</details>
 
 ## 体验路线
 
@@ -21,3 +36,11 @@ python3 -m http.server 8080 --bind 127.0.0.1
 ## 使用边界
 
 场景由代码生成。设备读数、工艺参数与运行状态用于交互演示，没有连接工厂控制器，不能用于生产调度或设备操作。
+
+## 相关项目
+
+[Battery Line Twin](https://github.com/wenjun-uni/battery-line-twin) · [Stellar Steel](https://github.com/wenjun-uni/stellar-steel) · [作品目录](https://github.com/wenjun-uni/wenjun-uni)
+
+## 许可范围
+
+本项目的原创代码采用 [MIT 许可](LICENSE)。上游代码、第三方数据、素材和商标分别遵循原有条款。
