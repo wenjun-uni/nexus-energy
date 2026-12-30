@@ -2,7 +2,7 @@
 
 ![Nexus Energy](showcase/cover.svg)
 
-[English](README.en.md) · [架构、开发与路线图](DEVELOPMENT.md) · [自动测试](https://github.com/wenjun-uni/nexus-energy/actions/workflows/checks.yml) · **[在线演示](https://wenjun-uni.github.io/wenjun-uni/demo/nexus-energy/)** · [操作动图](showcase/demo.gif) · [发布版本](https://github.com/wenjun-uni/nexus-energy/releases)
+[English](README.en.md) · [架构、开发与路线图](DEVELOPMENT.md) · [自动测试](https://github.com/wenjun-uni/nexus-energy/actions/workflows/checks.yml) · **[在线演示](https://wenjun-uni-projects.wenjunzeng.chatgpt.site/demo/nexus-energy/)** · [操作动图](showcase/demo.gif) · [发布版本](https://github.com/wenjun-uni/nexus-energy/releases)
 
 储能电池制造的互动控制台，支持从产线矩阵进入设备检查与电芯结构视图。
 

@@ -2,7 +2,7 @@
 
 ![Nexus Energy](showcase/cover.svg)
 
-[简体中文](README.md) · [Architecture & roadmap · 中文](DEVELOPMENT.md) · [Checks](https://github.com/wenjun-uni/nexus-energy/actions/workflows/checks.yml) · **[Try it online](https://wenjun-uni.github.io/wenjun-uni/demo/nexus-energy/)** · [Watch demo](showcase/demo.gif) · [Releases](https://github.com/wenjun-uni/nexus-energy/releases)
+[简体中文](README.md) · [Architecture & roadmap · 中文](DEVELOPMENT.md) · [Checks](https://github.com/wenjun-uni/nexus-energy/actions/workflows/checks.yml) · **[Try it online](https://wenjun-uni-projects.wenjunzeng.chatgpt.site/demo/nexus-energy/)** · [Watch demo](showcase/demo.gif) · [Releases](https://github.com/wenjun-uni/nexus-energy/releases)
 
 Move from a plant-wide production matrix to individual equipment and cell structure views. Compare the current interface with an earlier layout in a separate page.
 
